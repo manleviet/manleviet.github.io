@@ -14,13 +14,13 @@ My services, organisation, and volunteering activities for the research communit
 
 ### Program Committee Member
 
-- **2026**: [ConfWS 2026](https://confws.github.io/)
+- **2026**: [ConfWS 2026](https://confws.github.io/), [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)
 - **2025**: [RecSys 2025](https://recsys.acm.org/recsys25/), [SPLC 2025](https://2025.splc.net), [ECAI 2025](https://ecai2025.org), [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/)
 - **2024**: [ConfWS 2024](https://confws.github.io/2024/), [IntRS 2024](https://recsys.acm.org/recsys24/intrs/), [SPLC 2024](https://splc.net)
 
 ### Conference and Journal Reviewer
 
-- **2026**: 1 × [SoSyM](https://www.sosym.org/), 1 × [JIIS](https://link.springer.com/journal/10844), 2 × [ConfWS 2026](https://confws.github.io/)
+- **2026**: 1 × [SoSyM](https://www.sosym.org/), 1 × [JIIS](https://link.springer.com/journal/10844), 2 × [ConfWS 2026](https://confws.github.io/), 3 × [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)
 - **2025**: 2 × [RecSys 2025](https://recsys.acm.org/recsys25/), 2 × [SPLC 2025](https://2025.splc.net), 4 × [ECAI 2025](https://ecai2025.org), 7 × [JIIS](https://link.springer.com/journal/10844), 5 × [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/)
 - **2024**: 2 × [ConfWS 2024](https://confws.github.io/2024/), 2 × [IntRS 2024](https://recsys.acm.org/recsys24/intrs/), 3 × [SPLC 2024](https://splc.net), 2 × [ESWA](https://www.sciencedirect.com/journal/expert-systems-with-applications)
 

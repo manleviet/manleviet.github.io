@@ -5,7 +5,7 @@ title: Selected Publications – Viet-Man Le
 
 ## Selected Publications
 
-I have authored and co-authored **more than 50 peer-reviewed papers**, including **3 publications at AAAI** (CORE A*) and contributions at **ICSE-NIER**, **SAC**, **PAIS/ECAI**, **SPLC**, **VaMoS**, **JAIR** (SCIMAGO Q1), **JIIS**, and **Software Impacts**. According to [Google Scholar](https://scholar.google.com/citations?user=l2UTi1MAAAAJ&hl=en){:target="_blank"} (as of May 2026), my work has received **775 citations**, with an **h-index of 13** and **i10-index of 17**. My most cited paper has accumulated **105 citations**.
+I have authored and co-authored **more than 50 peer-reviewed papers**, including **3 publications at AAAI** (CORE A*) and contributions at **ICSE-NIER**, **SAC**, **PAIS/ECAI**, **SPLC**, **VaMoS**, **JAIR** (SCIMAGO Q1), **JIIS**, and **Software Impacts**. According to [Google Scholar](https://scholar.google.com/citations?user=l2UTi1MAAAAJ&hl=en){:target="_blank"} (as of September 2026), my work has received **973 citations**, with an **h-index of 14** and **i10-index of 18**. My most cited paper has accumulated **126 citations**.
 
 Below is a selection of my peer-reviewed publications, listed in reverse chronological order. The complete publication record is available on the external profiles below.
 
@@ -20,19 +20,19 @@ External profiles:
 
 ## Theses
 
-*All theses listed below were formally defended before an academic committee: a 3-member committee for the Bachelor's thesis and the Master 1 TPE, and a 5-member committee for the Master's thesis.*
+*Each thesis listed below was formally defended before an academic committee: a 3-member committee for the PhD thesis, the Bachelor's thesis, and the Master 1 TPE, and a 5-member committee for the Master's thesis.*
 
 <div markdown="1" class="pubs">
 
-<!-- <div class="pub" markdown="1">
-**Intelligent Techniques for Efficient Diagnostic Reasoning in Constraint-Based Systems**
+<div class="pub" markdown="1">
+**[Intelligent Techniques for Efficient Diagnostic Reasoning in Constraint-Based Systems](/assets/pdf/Le_PhD_Thesis.pdf){:target="_blank"}**
 
-**PhD Thesis** (in progress, expected 2026)
+**PhD Thesis** (Dr.techn., defended on 14 September 2026, grade *very good*)
 
-Supervisor: [Professor Alexander Felfernig](https://ase.ist.tugraz.at/staff/alexander-felfernig/){:target="_blank”}, [Graz University of Technology](https://www.tugraz.at/){:target="_blank"}, Austria. 
+Supervisor: [Professor Alexander Felfernig](https://ase.ist.tugraz.at/staff/alexander-felfernig/){:target="_blank"}, [Graz University of Technology](https://www.tugraz.at/){:target="_blank"}, Austria.
 
-Develops solver-agnostic algorithms for conflict detection, diagnosis, and quality assurance in constraint-based systems, such as configuration systems and recommender systems.
-</div> -->
+A cumulative dissertation developing solver-agnostic algorithms for conflict detection, diagnosis, and quality assurance in constraint-based systems, such as configuration systems, recommender systems, and software product lines.
+</div>
 
 <div class="pub" markdown="1">
 **[Navigation System in Image Databases](/assets/pdf/2011-Le-MSc-Thesis-Navigation-Image-Databases.pdf){:target="_blank"}**

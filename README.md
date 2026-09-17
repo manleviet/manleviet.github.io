@@ -1,6 +1,6 @@
 # manleviet.github.io
 
-Personal academic website of **Viet-Man Le** — PhD candidate at TU Graz, Austria, working on knowledge-based diagnosis, configuration systems, and explanations in AI.
+Personal academic website of **Viet-Man Le**, researcher at TU Graz, Austria, working on knowledge-based diagnosis, configuration systems, and explanations in AI.
 
 Live site: **<https://manleviet.github.io>**
 

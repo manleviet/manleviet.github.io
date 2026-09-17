@@ -9,11 +9,11 @@ title: Teaching – Viet-Man Le
 
 **Introduction to Structured Programming** (ISP) — *Summer Semester*, 2020–2026
 
-Position: **University Assistant** — responsible for organizing the course and designing assignments. The course provides a foundational overview of core programming concepts and techniques in the C programming language (nominated for the *Best Teaching Award* in 2023, 2024, and 2025).
+Position: **University Assistant** (2020–2026) — responsible for organizing the course and designing assignments. The course provides a foundational overview of core programming concepts and techniques in the C programming language (nominated for the *Best Teaching Award* in 2023, 2024, and 2025).
 
 **Object-Oriented Analysis and Design** (OAD) — *Winter Semester*, 2022–2026
 
-Position: **University Assistant** — responsible for designing assignments on design principles and design patterns; lecturer on *Design Patterns* in 2024 and 2025. The course provides a foundational introduction to object-oriented software development, covering class diagrams, state charts, object-relational mapping, design patterns, automated testing, and fundamental software design principles.
+Position: **University Assistant** (2022–2026) — responsible for designing assignments on design principles and design patterns; lecturer on *Design Patterns* in 2024 and 2025. The course provides a foundational introduction to object-oriented software development, covering class diagrams, state charts, object-relational mapping, design patterns, automated testing, and fundamental software design principles.
 
 ### Bachelor and Master Thesis Co-supervision
 
