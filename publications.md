@@ -5,7 +5,7 @@ title: Selected Publications – Viet-Man Le
 
 ## Selected Publications
 
-I have authored and co-authored **more than 50 peer-reviewed papers**, including **3 publications at AAAI** (CORE A*) and contributions at **ICSE-NIER**, **SAC**, **PAIS/ECAI**, **SPLC**, **VaMoS**, **JAIR** (SCIMAGO Q1), **JIIS**, and **Software Impacts**. According to [Google Scholar](https://scholar.google.com/citations?user=l2UTi1MAAAAJ&hl=en){:target="_blank"} (as of September 2026), my work has received **973 citations**, with an **h-index of 14** and **i10-index of 18**. My most cited paper has accumulated **126 citations**.
+I have authored and co-authored **more than 50 peer-reviewed papers**, including **3 publications at AAAI** (CORE A*) and contributions at **ICSE-NIER**, **SAC**, **PAIS/ECAI**, **SPLC**, **VaMoS**, **JAIR** (SCIMAGO Q1), **JIIS**, and **Software Impacts**. According to [Google Scholar](https://scholar.google.com/citations?user=l2UTi1MAAAAJ&hl=en){:target="_blank"} (as of December 2026), my work has received **1,065 citations**, with an **h-index of 14** and **i10-index of 17**. My most cited paper has accumulated **140 citations**.
 
 Below is a selection of my peer-reviewed publications, listed in reverse chronological order. The complete publication record is available on the external profiles below.
 
@@ -27,7 +27,7 @@ External profiles:
 <div class="pub" markdown="1">
 **[Intelligent Techniques for Efficient Diagnostic Reasoning in Constraint-Based Systems](/assets/pdf/Le_PhD_Thesis.pdf){:target="_blank"}**
 
-**PhD Thesis** (Dr.techn., defended on 14 September 2026, grade *very good*)
+**PhD Thesis** (Dr.techn., defended on 14 September 2026, passed with distinction)
 
 Supervisor: [Professor Alexander Felfernig](https://ase.ist.tugraz.at/staff/alexander-felfernig/){:target="_blank"}, [Graz University of Technology](https://www.tugraz.at/){:target="_blank"}, Austria.
 
