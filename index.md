@@ -17,6 +17,8 @@ I am now looking forward to research positions in academia and industry where I 
 
 ## News
 
+- **December 2026** — My dissertation *Intelligent Techniques for Efficient Diagnostic Reasoning in Constraint-Based Systems* has been nominated by [Graz University of Technology](https://www.tugraz.at/){:target="_blank"} for the [*GI Dissertation Award 2026*](https://gi.de/dissertationspreis){:target="_blank"} of the German Informatics Society (GI).
+
 - **September 2026** — Our paper [Automated Testing and Debugging of Configuration Knowledge Bases With Direct Diagnosis](https://doi.org/10.1007/s10844-026-01090-3){:target="_blank"} is published in the [*Journal of Intelligent Information Systems*](https://link.springer.com/journal/10844){:target="_blank"} (JIIS), a SCImago Q2 venue.
 
 - **September 2026** — Defended my doctoral thesis *Intelligent Techniques for Efficient Diagnostic Reasoning in Constraint-Based Systems* at TU Graz, under the supervision of [Professor Alexander Felfernig](https://felfernig.sai.tugraz.at){:target="_blank"}, and passed with distinction.
