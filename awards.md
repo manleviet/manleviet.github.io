@@ -5,6 +5,8 @@ title: Honors, Awards & Grants – Viet-Man Le
 
 ## Honors, Awards & Grants
 
+- **2026** — Nominated by [Graz University of Technology](https://www.tugraz.at/){:target="_blank"} as a candidate for the [*GI Dissertation Award 2026*](https://gi.de/dissertationspreis){:target="_blank"} (*GI-Dissertationspreis*) of the [German Informatics Society (GI)](https://gi.de/){:target="_blank"}, for the dissertation *Intelligent Techniques for Efficient Diagnostic Reasoning in Constraint-Based Systems*.
+
 - **2026** — *Projektfonds Lehre 2026*, TU Graz Vice-Rectorate for Teaching, for the **MIRROR** project — *Material Improvement through Reflective Review of Outputs and Resources*, an LLM-based teaching innovation project (team member; PI: Professor Alexander Felfernig).
 
 - **2023, 2024, 2025** — Nominated for the *Best Teaching Award* in the course *Introduction to Structured Programming* (ISP) at [Graz University of Technology](https://www.tugraz.at/){:target="_blank"}.
