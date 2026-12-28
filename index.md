@@ -5,7 +5,7 @@ title: Viet-Man Le
 
 <img class="profile-picture" src="/assets/images/me.jpeg">
 
-Hi👋! I am a Project Assistant at the [Institute of Software Engineering and Artificial Intelligence](https://www.tugraz.at/institute/ist/home){:target="_blank"} of [Graz University of Technology](https://www.tugraz.at/){:target="_blank"} (TU Graz), Austria, working on Knowledge-based Diagnosis, Configuration Systems, Software Product Lines, and Explanations in AI.
+Hi👋! I am a Project Assistant at the [Institute of Software Engineering and Artificial Intelligence](https://www.tugraz.at/institute/ist/home){:target="_blank"} of [Graz University of Technology](https://www.tugraz.at/){:target="_blank"} (TU Graz), Austria, working on Model-based Diagnosis, Configuration Systems, Software Product Lines, and Explanations in AI.
 
 I received my doctoral degree (Dr.techn.) from TU Graz in September 2026. Supervised by [Professor Alexander Felfernig](https://felfernig.sai.tugraz.at){:target="_blank"}, my doctoral research — *Intelligent Techniques for Efficient Diagnostic Reasoning in Constraint-Based Systems* — developed solver-agnostic algorithms for conflict detection, diagnosis, and quality assurance that scale to industrial constraint-based systems, including configuration systems and recommender systems. More recent work extends these foundations toward causality-based explanations and Large Language Models for Software Product Line Engineering.
 
