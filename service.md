@@ -14,6 +14,7 @@ My services, organisation, and volunteering activities for the research communit
 
 ### Program Committee Member
 
+- **2027**: [ECAI 2027](https://ecai2027.org) (Senior PC)
 - **2026**: [ConfWS 2026](https://confws.github.io/), [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/)
 - **2025**: [RecSys 2025](https://recsys.acm.org/recsys25/), [SPLC 2025](https://2025.splc.net), [ECAI 2025](https://ecai2025.org), [AAAI 2026](https://aaai.org/conference/aaai/aaai-26/)
 - **2024**: [ConfWS 2024](https://confws.github.io/2024/), [IntRS 2024](https://recsys.acm.org/recsys24/intrs/), [SPLC 2024](https://splc.net)
